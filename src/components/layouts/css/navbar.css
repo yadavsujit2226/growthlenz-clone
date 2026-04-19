@@ -1,0 +1,47 @@
+.nav-bar{
+    height: 12vh;
+    width: 100%;
+    position: sticky;
+    top:0;
+    background-color: white;
+    z-index: 2;
+    
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.nav-bar img{
+    height: 50%;
+    width : 11rem;
+}
+
+.nav-bar ul{
+        height: 100%;
+        width: 50%;
+
+        color: #0F3678;
+        font-weight: 550;
+    list-style-type: none;
+
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.nav-bar ul li:hover{
+    color: rgb(80, 80, 239);
+}
+
+.nav-bar button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+    font-size: 1.2rem;
+   background-color: #0F3678;
+   height: 60%;
+   width: 9%;
+   border-radius: 3px;
+   border: 0;
+}
